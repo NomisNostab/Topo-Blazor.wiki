@@ -14,4 +14,6 @@ All new development will be done against the Topo-Blazor project, not this one.
 ### Browser
 To run Topo just go to https://nomisnostab.github.io/Topo-Blazor/ and it will download and start, be patient while it downloads.
 
+Topo will run on just about all browsers on desktops, laptops, iPads and other mobile devices.
+
 
