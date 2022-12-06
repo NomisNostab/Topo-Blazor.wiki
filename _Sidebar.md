@@ -6,3 +6,4 @@
 ### [OAS](https://github.com/NomisNostab/Topo-Blazor/wiki/OAS)
 ### [SIA](https://github.com/NomisNostab/Topo-Blazor/wiki/SIA)
 ### [Milestone](https://github.com/NomisNostab/Topo-Blazor/wiki/Milestone)
+### [Logbook](https://github.com/NomisNostab/Topo-Blazor/wiki/Logbook)
