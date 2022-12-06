@@ -12,6 +12,7 @@ The Download Attendance link will download an attendance list in csv format, if 
 
 The Generate Attendance report button will generate and download the report. Blue as pdf, green excel.
 
-It shows all events between two dates with a breakdown of the number of events in each challenge area. The events are colour coded as well. Each row shows the attendance of the youth and adult with a total at the end. Appended to the name is a percentage attendance rate based on attendance from the starting date to the ending date (or the current date if the ending date is in the future).
+It shows all events between two dates with a breakdown of the number of events in each challenge area. The events are colour coded as well. Each row shows the attendance of the youth (as P/A/L) and adult with a total at the end. Appended to the name is a percentage attendance rate based on attendance from the starting date to the ending date (or the current date if the ending date is in the future).
 
-![TopoAttendanceReport](https://user-images.githubusercontent.com/65288066/200304138-7f9f31a8-e37e-4e9b-871e-41029454922d.png)
+![TopoAttendanceReport](https://user-images.githubusercontent.com/65288066/205898229-c54b5e26-c748-45c1-9457-8d94381b02d2.png)
+
