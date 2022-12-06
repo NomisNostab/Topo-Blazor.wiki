@@ -7,3 +7,4 @@
 ### [SIA](https://github.com/NomisNostab/Topo-Blazor/wiki/SIA)
 ### [Milestone](https://github.com/NomisNostab/Topo-Blazor/wiki/Milestone)
 ### [Logbook](https://github.com/NomisNostab/Topo-Blazor/wiki/Logbook)
+### [Wallchart](https://github.com/NomisNostab/Topo-Blazor/wiki/Wallchart)
