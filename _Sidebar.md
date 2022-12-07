@@ -9,3 +9,4 @@
 ### [Logbook](https://github.com/NomisNostab/Topo-Blazor/wiki/Logbook)
 ### [Wallchart](https://github.com/NomisNostab/Topo-Blazor/wiki/Wallchart)
 ### [Additional Awards](https://github.com/NomisNostab/Topo-Blazor/wiki/Additional-Awards)
+### [Approvals](https://github.com/NomisNostab/Topo-Blazor/wiki/Approvals)
