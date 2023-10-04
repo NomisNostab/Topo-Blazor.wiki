@@ -26,3 +26,12 @@ The last section shows the OSA, SIA and Peak Award progress.
 ![ProgressDetailsOasSia](https://user-images.githubusercontent.com/65288066/216812214-6b669936-90ce-4385-9be4-63cff031ab95.png)
 
 This information can be of help when completing the Peak Award form as well as seeing how a youth member is progressing.
+
+The buttons at the bottom will generate reports.
+
+![ProgressDetailsButtons](https://github.com/NomisNostab/Topo-Blazor/assets/65288066/c69be9f3-a9eb-4306-8d01-691f07905f38)
+
+The Progress Report buttons will generate a report of the progress page in either PDF or XLSX.  
+The Core OAS Report button will generate an OAS iStatement PDF report for the all of the started OAS core stages.  
+The OAS Report button will generate an OAS iStatement DPF report for the all of the started OAS stages.  
+These last two will be helpful in keeping track of Jamboree requirements.
