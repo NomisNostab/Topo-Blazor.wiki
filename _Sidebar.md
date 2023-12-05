@@ -12,3 +12,4 @@
 ### [Approvals](https://github.com/NomisNostab/Topo-Blazor/wiki/Approvals)
 ### [Backup](https://github.com/NomisNostab/Topo-Blazor/wiki/Backup-Restore)
 ### [Personal Progress](https://github.com/NomisNostab/Topo-Blazor/wiki/Personal-Progress)
+### [Debug Logs](https://github.com/NomisNostab/Topo-Blazor/wiki/Debug-Logs)
