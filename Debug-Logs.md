@@ -1,5 +1,5 @@
 # Generating Console Logs
-Sometimes to assist me in resolving an issue I might ask for a copy of the console log for the issue in question.
+Sometimes, to assist me in resolving an issue, I might ask for a copy of the console log for the issue in question.
 ## Process
 Log out of Topo.
 Press F12 to open the Developer Console.  
