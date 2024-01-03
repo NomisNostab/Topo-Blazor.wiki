@@ -12,5 +12,5 @@ When complete.
 Go back to the console.
 Right click and select Save As and save the file.
 
-PM me to get my email address if required. Don't attach the file to a GitHub issue.  
+PM me on Facebook to get my email address if required. Don't attach the file to a GitHub issue.  
 Send me the file.
