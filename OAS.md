@@ -16,9 +16,15 @@ Multiple stages can be selected at once by holding the ctrl/cmd key when clickin
 
 ![OASFiltersStages3](https://user-images.githubusercontent.com/65288066/200306226-d14c5b80-0691-42e6-80ab-6139214eec09.png)
 
+Core stages can be selected using the Select Core OAS and Stage options. Multiple stages can be selected and you can add or remove items from the selected stage box.
+
+![image](https://github.com/user-attachments/assets/4a5059ee-039d-4f27-8fdf-d7e87cc85ac0)
+
 Select the Unit and Stage(s) and click Generate OAS Report to download the report. 
 
 Use the Hide completed members option to only show in progress members in the report. 
+
+Use the Suppress Last Name option to show the first letter of a members last name on the report. 
 
 One page will be created per selected stage. Use the Break by Patrol option to break each stage into one page per patrol.
 
